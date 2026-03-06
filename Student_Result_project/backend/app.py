@@ -10,6 +10,8 @@ import os
 from dotenv import load_dotenv
 from logger_config import get_logger
 
+import utils.transport
+import utils.session
 logger = get_logger(__name__)
 
 load_dotenv()
